@@ -4,7 +4,7 @@ Fly the drones in **Bellum** with a RadioMaster TX16S (or another EdgeTX radio) 
 
 This is an unofficial community setup. It isn't made or supported by the Bellum developers.
 
-> **Status:** the button layout below is tested on the **al-Zalaam** drone. The other factions' drones are still being tested.
+> **Status:** the button layout below is tested on the **al-Zalaam** drone and the **SATYR**, and works the same on both. The third faction's drone is still being tested.
 
 ## How it works
 
@@ -16,7 +16,7 @@ EdgeTX radio (USB Joystick)  ->  x360ce + ViGEmBus  ->  virtual Xbox controller 
 - **The radio** runs a sim-only model, `BELLUM SIM`. It sends the sticks, two knobs and the switches over USB, and does the kill switch and free look itself.
 - **x360ce** turns the radio into a virtual Xbox controller using the **ViGEmBus** driver. That driver-level virtual controller works alongside Easy Anti-Cheat. **Don't use x360ce's DLL / "Games" mode.**
 
-## Controls (al-Zalaam drone)
+## Controls (al-Zalaam drone and SATYR)
 
 | Radio | Function | Xbox control |
 |---|---|---|
@@ -32,7 +32,7 @@ EdgeTX radio (USB Joystick)  ->  x360ce + ViGEmBus  ->  virtual Xbox controller 
 | SD, -100 end | center camera | D-pad Left |
 | SE | toggle safe mode | Back |
 | SG | toggle altitude hold | Right stick click |
-| SH (spring button) | drop grenade | A |
+| SH (spring button) | drop grenade (al-Zalaam; the SATYR has no drop) | A |
 | SB, both ends | camera zoom (to be confirmed) | X / Y |
 | SA | (spare) | LB |
 | S1 knob | (spare) | axis 5, unmapped |
