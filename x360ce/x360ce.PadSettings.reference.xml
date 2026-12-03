@@ -1,0 +1,24 @@
+<!--User and Preset PadSettings.-->
+<Data Version="0">
+  <Items>
+    <PadSetting>
+      <ButtonA>3</ButtonA>
+      <ButtonBack>7</ButtonBack>
+      <ButtonX>5</ButtonX>
+      <ButtonY>9</ButtonY>
+      <DPadDown>4</DPadDown>
+      <DPadLeft>10</DPadLeft>
+      <DPadRight>6</DPadRight>
+      <LeftShoulder>2</LeftShoulder>
+      <LeftThumbAxisX>a1</LeftThumbAxisX>
+      <LeftThumbAxisY>a2</LeftThumbAxisY>
+      <LeftTrigger>x-3</LeftTrigger>
+      <LeftTriggerDeadZone>10</LeftTriggerDeadZone>
+      <RightThumbAxisX>a4</RightThumbAxisX>
+      <RightThumbAxisY>a6</RightThumbAxisY>
+      <RightThumbButton>8</RightThumbButton>
+      <RightTrigger>x3</RightTrigger>
+      <RightTriggerDeadZone>10</RightTriggerDeadZone>
+    </PadSetting>
+  </Items>
+</Data>
