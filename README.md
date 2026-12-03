@@ -2,6 +2,10 @@
 
 Fly the drones in **Bellum** with a RadioMaster TX16S (or another EdgeTX radio) instead of a gamepad. You get proportional sticks and throttle, free look on a switch, and a **kill switch** that cuts every input when you're back on foot.
 
+![A TX16S running the BELLUM SIM model, flying the al-Zalaam drone in Bellum](images/al-zalaam-flight.webp)
+
+*The al-Zalaam drone in flight, controlled by a TX16S.*
+
 This is an unofficial community setup. It isn't made or supported by the Bellum developers.
 
 > **Status:** the button layout below is tested on the **al-Zalaam** drone and the **SATYR**, and works the same on both. The third faction's drone is still being tested.
