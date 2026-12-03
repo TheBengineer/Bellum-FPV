@@ -8,7 +8,7 @@ Fly the drones in **Bellum** with a RadioMaster TX16S (or another EdgeTX radio) 
 
 This is an unofficial community setup. It isn't made or supported by the Bellum developers.
 
-> **Status:** the button layout below is tested on the **al-Zalaam** drone and the **SATYR**, and works the same on both. The third faction's drone is still being tested.
+> **Status:** tested on all three factions' drones (**al-Zalaam**, **SATYR** and the **Rangers**). The same layout works on all of them.
 
 ## How it works
 
@@ -20,7 +20,7 @@ EdgeTX radio (USB Joystick)  ->  x360ce + ViGEmBus  ->  virtual Xbox controller 
 - **The radio** runs a sim-only model, `BELLUM SIM`. It sends the sticks, two knobs and the switches over USB, and does the kill switch and free look itself.
 - **x360ce** turns the radio into a virtual Xbox controller using the **ViGEmBus** driver. That driver-level virtual controller works alongside Easy Anti-Cheat. **Don't use x360ce's DLL / "Games" mode.**
 
-## Controls (al-Zalaam drone and SATYR)
+## Controls (all factions)
 
 | Radio | Function | Xbox control |
 |---|---|---|
@@ -56,6 +56,8 @@ With SC at its **+100 end**, the radio:
 - moves your **roll/pitch stick** onto the camera (Right Stick X/Y), while holding the drone's roll and pitch level.
 
 Throttle and yaw keep working. Flip SC back to centre to fly normally, or to the other end to re-center the camera.
+
+**Known limitation: free look is slow.** Bellum caps how fast the camera turns on a controller. This setup already sends full stick (100% on Right Stick X/Y), and changing Bellum's free-look sensitivity didn't speed it up in testing. Nothing on the radio or in x360ce can push past that.
 
 ## What you need
 
